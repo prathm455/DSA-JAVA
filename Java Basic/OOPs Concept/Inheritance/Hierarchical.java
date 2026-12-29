@@ -1,3 +1,4 @@
+//Hierarchical inheritance
 class People{
     int number=100;
     int men=60;
